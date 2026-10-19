@@ -1,0 +1,122 @@
+diff --git a/pcsx2-sdl/Main.cpp b/pcsx2-sdl/Main.cpp
+index 7aa0397f6..ea94e3412 100644
+--- a/pcsx2-sdl/Main.cpp
++++ b/pcsx2-sdl/Main.cpp
+@@ -24,6 +24,7 @@
+ // Audio + input come from SDL3 via the existing SDLAudioStream / SDLInputSource
+ // modules in the core (already linked, already non-Qt).
+ 
++#include <array>
+ #include <atomic>
+ #include <chrono>
+ #include <condition_variable>
+@@ -369,6 +370,54 @@ static bool WaylandSessionPresent()
+ 	return wl && *wl;
+ }
+ 
++// Forward desktop keyboard events through the CPU queue. The handheld SDL frontend
++// normally has gamepads only; a Pi desktop also needs the existing Keyboard/ bindings.
++static bool SDLCALL Pi5WindowEventWatch(void*, SDL_Event* event)
++{
++ if (event->type == SDL_EVENT_QUIT || event->type == SDL_EVENT_WINDOW_CLOSE_REQUESTED)
++ {
++  s_shutdown_requested.store(true, std::memory_order_release);
++ }
++ else if (event->type == SDL_EVENT_KEY_DOWN || event->type == SDL_EVENT_KEY_UP ||
++          event->type == SDL_EVENT_WINDOW_FOCUS_LOST)
++ {
++  if ((event->type == SDL_EVENT_KEY_DOWN || event->type == SDL_EVENT_KEY_UP) && event->key.repeat)
++   return true;
++  const bool lost_focus = event->type == SDL_EVENT_WINDOW_FOCUS_LOST;
++  const bool down = event->type == SDL_EVENT_KEY_DOWN;
++  SDL_Scancode code = lost_focus ? SDL_SCANCODE_UNKNOWN : event->key.scancode;
++  if (code == SDL_SCANCODE_RCTRL) code = SDL_SCANCODE_LCTRL;
++  if (code == SDL_SCANCODE_RSHIFT) code = SDL_SCANCODE_LSHIFT;
++  if (code == SDL_SCANCODE_RALT) code = SDL_SCANCODE_LALT;
++  Host::RunOnCPUThread([lost_focus, down, code] {
++   static std::array<bool, SDL_SCANCODE_COUNT> pressed{};
++   if (lost_focus)
++   {
++    for (u32 key = 0; key < pressed.size(); key++)
++    {
++     if (!pressed[key]) continue;
++     pressed[key] = false;
++     const auto binding = InputManager::MakeHostKeyboardKey(key);
++     ImGuiManager::ProcessHostKeyEvent(binding, 0.0f);
++     InputManager::InvokeEvents(binding, 0.0f);
++    }
++    return;
++   }
++   if (code <= SDL_SCANCODE_UNKNOWN || code >= SDL_SCANCODE_COUNT) return;
++   pressed[code] = down;
++   if (code == SDL_SCANCODE_ESCAPE && down)
++   {
++    FullscreenUI::OpenPauseMenu();
++    return;
++   }
++   const auto binding = InputManager::MakeHostKeyboardKey(static_cast<u32>(code));
++   if (!ImGuiManager::ProcessHostKeyEvent(binding, down ? 1.0f : 0.0f))
++    InputManager::InvokeEvents(binding, down ? 1.0f : 0.0f);
++  }, false);
++ }
++ return true;
++}
++
+ // Bring up an SDL3 Vulkan window on the Wayland compositor and populate `wi`
+ // with its wl_display / wl_surface. Returns false (and leaves s_wayland_window
+ // null) if anything fails, so the caller falls back to VulkanDirect.
+@@ -412,6 +461,7 @@ static bool BuildWaylandWindowInfo(WindowInfo& wi)
+ 			SDL_QuitSubSystem(SDL_INIT_VIDEO);
+ 			return false;
+ 		}
++		SDL_AddEventWatch(Pi5WindowEventWatch, nullptr);
+ 	}
+ 
+ 	if (!s_wayland_window)
+@@ -854,12 +904,21 @@ std::string Host::TranslatePluralToString(const char* context, const char* msg,
+ 
+ std::optional<u32> InputManager::ConvertHostKeyboardStringToCode(const std::string_view str)
+ {
+-	return std::nullopt;
++ if (str == "Control") return SDL_SCANCODE_LCTRL;
++ if (str == "Shift") return SDL_SCANCODE_LSHIFT;
++ if (str == "Alt") return SDL_SCANCODE_LALT;
++ const SDL_Scancode code = SDL_GetScancodeFromName(std::string(str).c_str());
++ return code != SDL_SCANCODE_UNKNOWN ? std::optional<u32>(static_cast<u32>(code)) : std::nullopt;
+ }
+ 
+ std::optional<std::string> InputManager::ConvertHostKeyboardCodeToString(u32 code)
+ {
+-	return std::nullopt;
++ if (code == SDL_SCANCODE_LCTRL) return "Control";
++ if (code == SDL_SCANCODE_LSHIFT) return "Shift";
++ if (code == SDL_SCANCODE_LALT) return "Alt";
++ if (code >= SDL_SCANCODE_COUNT) return std::nullopt;
++ const char* name = SDL_GetScancodeName(static_cast<SDL_Scancode>(code));
++ return name && *name ? std::optional<std::string>(name) : std::nullopt;
+ }
+ 
+ const char* InputManager::ConvertHostKeyboardCodeToIcon(u32 code)
+@@ -954,6 +1013,14 @@ void Pcsx2SDL::CPUThreadMain(VMBootParameters initial_params, bool start_in_fsui
+ 				continue;
+ 
+ 			case VMState::Paused:
++			{
++				VMManager::IdlePollUpdate();
++				std::unique_lock<std::mutex> lock(s_cpu_queue_lock);
++				s_cpu_queue_cv.wait_for(lock, std::chrono::milliseconds(16),
++					[]() { return !s_cpu_queue.empty(); });
++				continue;
++			}
++
+ 			case VMState::Shutdown:
+ 			{
+ 				// If a CLI-supplied boot is pending, kick it now.
+@@ -1112,6 +1179,7 @@ int main(int argc, char* argv[])
+ 	// CPU/GS threads are gone so nothing is still presenting to the surface.
+ 	if (s_wayland_window)
+ 	{
++		SDL_RemoveEventWatch(Pi5WindowEventWatch, nullptr);
+ 		SDL_DestroyWindow(s_wayland_window);
+ 		s_wayland_window = nullptr;
+ 		SDL_QuitSubSystem(SDL_INIT_VIDEO);

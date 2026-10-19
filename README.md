@@ -6,6 +6,11 @@ Compute Module 5 Rev 1.0 and 16 GiB of unified memory. The documented runtimes
 include Box86, Box64, Wine, FEX, native ARM ports and the experimental native
 Steam ARM64 client.
 
+The repository also includes the [ES-DE retro library and emulator setup](docs/emulation-retro.md)
+for Debian ARM64, with [restorable configuration and maintenance scripts](scripts/emulation/README.md)
+for RetroArch, the uConsole Fn+G controls and experimental ARMSX2 builds.
+No games, BIOS, emulator binaries or save files are included.
+
 This repository documents changes made to legally obtained game installations.
 It does not contain games, installers, commercial assets, proprietary DLLs,
 keys, cracks, or DRM bypasses.

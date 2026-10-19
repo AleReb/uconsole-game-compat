@@ -1,0 +1,354 @@
+{
+  "format": 1,
+  "snapshot_date": "2026-10-19",
+  "files": [
+    {
+      "path": "Emuladores/Abrir-Biblioteca.sh",
+      "sha256": "21ee7a30430cb6423b50fce15c9e408f376664666acce91fd1361f5d11526deb",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/Actualizar-biblioteca.sh",
+      "sha256": "e8b9e9e4be07bcdb553ce4c6df242aacc34fd1abac23e7b5bfc3d3e9f2fcb681",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/Actualizar-caratulas.sh",
+      "sha256": "ef9302f3c602a08c00ad2b41301ccc69c0beeced04d84f1e3e855ffa26a2cd3b",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/Actualizar-paquetes.sh",
+      "sha256": "595049d81121ec6a21c90d33f4ef9f9e4cc873c0badd02f81afb4bcc260a465c",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/CONTROLES-UCONSOLE.md",
+      "sha256": "e74e693f54ba8edfb545240a4c89cde24a6f94492c82846db994ad784d4151cf",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/ES-DE/controllers/es_controller_mappings.cfg",
+      "sha256": "9ae2649cc2662512d74bfde13bf0844e148913c70ed4bac03825d4ac6d4b1d54",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/ES-DE/custom_systems/es_systems.xml",
+      "sha256": "af76bf1dcca14fd81ed4208c2984cb7977fb6a97321fdbe5fd119157f6d40f20",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/ES-DE/herramientas/revisar-mando-uconsole.py",
+      "sha256": "6d7de95f7943074895b24772c9ba06d0f2ae435fd7e06fdf1adde5e5b47f2480",
+      "mode": 436,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/ES-DE/perfiles/uconsole-fn-g-sdl.cfg",
+      "sha256": "2ca6f0104ad4e9264f3fa130a936b3747c224cc3d3cafe8dd8842a873e36882c",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/ES-DE/perfiles/uconsole-fn-g.xml",
+      "sha256": "d87eee9dcec24214da71cdab72ff8a6d8bc9df858b59e7bd4ca45a8186cd73fd",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/ES-DE/settings/es_input.xml",
+      "sha256": "d87eee9dcec24214da71cdab72ff8a6d8bc9df858b59e7bd4ca45a8186cd73fd",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/ES-DE/settings/es_settings.xml",
+      "sha256": "07eca5031b5dc7c9a4b5d6a24c40a4ebbc97428fba99ad82e9ddd771a63a55c2",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/GUIA-DE-JUEGOS.md",
+      "sha256": "1683ccba0c26cdb67c645fd683df4e5657f95229128c81ea4727fbaf331ae3b2",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/LEEME.txt",
+      "sha256": "fbe9150b80b2d3f46829d01ec4d1c79a48472ab3820a687379fa847bcceb8b0a",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Abrir-AetherSX2.sh",
+      "sha256": "f0cdd2386ed19c693e5297c4f00cdfc4f531a9211a8954300fd413f3513642e9",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Abrir-PS2.sh",
+      "sha256": "82263872b545068b78e6271e0579ae778d43cd7c2bdfdcaee6ee0a5f3b66846f",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/OpenGL.ini",
+      "sha256": "e20a7bba37201bc62b1fa679c38ed3e9189376416ed128b7f576991207c50602",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/Vulkan.ini",
+      "sha256": "4195d0d64a7888313642fea79edbada3fbd40ee97edf1f2384a5608cf2c8a17c",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/comparar-ventana.py",
+      "sha256": "a30ccf819970992e11d54e85e2aa415e416c94c2a9746db20b415407b2f15232",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/comparar-visible.py",
+      "sha256": "47331798657f1159bc0566dbfbf0cc9350490e5f346ed9e6d3a12dd472c1d31f",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/comparar.py",
+      "sha256": "b12a3e2b64f9eff4609ac3c177424fbe99b197c5da1dbea862ee3b3b12fb5c41",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/optimizar.py",
+      "sha256": "2176f42b35231faa189beba792cc52165b2ab7d574d3a6f73bf0de3b5930b0de",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/probar-aether-opengl.py",
+      "sha256": "f9cd4196ae55b850260451d26311805a70b749edd38a264627f09ee3c87981fd",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Comparacion/probar-aether.py",
+      "sha256": "8bcb4569d1c715d2ed073f6f252c5bdc5b23d39c2c69abec7772b863109d4ba7",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/LEEME.txt",
+      "sha256": "c7b877dbee8c969120a41ae9d5d055174043f9d22c616162c171e6354106e217",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/compilar.py",
+      "sha256": "a9ffc77bdcd6c8d261338bd886825c88738d521489a232fb00dd2632491099cc",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/dependencias.txt",
+      "sha256": "8442def35d87142027582f029c6fbce363cd29749e86d53a201f71303030446f",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/depurar-salida.py",
+      "sha256": "0d20dbbac60368cc19a14efad119a63cbdbe65cad02793e71a47af3b624f56ba",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/entorno.json",
+      "sha256": "567764ddbaa2aff4d87e38ca637e468c30709e14cc635f3ba1e99b1b4c75720b",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/interfaz-pi5.patch",
+      "sha256": "44a785a21145be45b606e5454c0bc49ad8a035f229388263c5947a8f731b84bb",
+      "mode": 436,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/lanzar-shadow.py",
+      "sha256": "f74359b5ff1d200b5e8671a78c424115c023bc0912b940ae43a44a515690653c",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/perfiles/normal.ini",
+      "sha256": "04e0a265c05b5fc5edd0b65ce5c0d5c2e38be9335cf0dda01a883a91d1cd8c1d",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/perfiles/sin-efectos/C19A374E.pnach",
+      "sha256": "dfa4b263b799e8735d099f8eb6f8fd5480b628ebf73a15eb7f657a1b0d3c991f",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/perfiles/sin-efectos.ini",
+      "sha256": "7da21f6dc8eb5728a3e23ccc980593a04ff3b5a0168ae36eed1cb1ecff1a5ba5",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/probar-compilacion.py",
+      "sha256": "2c0b2f4d132a33c607c2b339ea752aa4e78f530be0fd641896c59866e64e57e8",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Compilacion-Pi5/probar-fps-pantalla.py",
+      "sha256": "1df34a57afed220de12c0ad8bfd1872b7a543a8456c16a17ba0e964ca5d69931",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Datos/ARMSX2/gamesettings/Shadow-OpenGL.ini",
+      "sha256": "d3f3a34b5b567c7544ac4ccb0b088f1d211abbb932ef079f28f7cbfa84eff8cc",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/PS2/Datos/ARMSX2/gamesettings/Shadow-experimental.ini",
+      "sha256": "330c43fc6a53ae7138cd5be26642e89fa2bc4b5aee4ccd267a5c237ff58af999",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/PS2/Datos/ARMSX2/inis/PCSX2.ini",
+      "sha256": "ee8fa8e9af4eac46f2a6a8c72aab70d6ce45132cc2453f02349d800a4cd4fe8c",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/PS2/Jugar-Shadow-Pi5-sin-efectos.sh",
+      "sha256": "d2fdc24c6be94fd1b5e026606718a02e0a4b536f16bc81985c7c2b49199f55ac",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Jugar-Shadow-Pi5.sh",
+      "sha256": "b39e7393a8ef940cbece92b7f029d83942fc1287c00ef477cf92f867cf451828",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Jugar-Shadow-experimental.sh",
+      "sha256": "835295fdf945bbef523a4f1fd14df777bfd2857dac0a38a4db8ed4d2fe6bd1e5",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/Jugar-Shadow-of-the-Colossus.sh",
+      "sha256": "f59764fb0da2be2234a97d95f44a0adb5326c6b56a577f2bfe928cbd7c1a55f1",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/PS2/lanzar-desde-biblioteca.sh",
+      "sha256": "550eea493257fd7b8c4423f1d3f8657b909a7755ac9ccdbd1fc81090d4d7eb6a",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/RetroArch/Autoconfig/sdl2/Clockwork_uConsole_FnG.cfg",
+      "sha256": "b89890b0e67979d635b08efb015b482c1a05b645fd0b068b1ab39e2afbb6c77a",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/RetroArch/probar-arcade.py",
+      "sha256": "3306bf9672c2bd7a70e7036d40198249d06a549f2811bb157520f14442053856",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/RetroArch/probar-gbc.py",
+      "sha256": "66d8374f1276892144a27ac2dd556383a6b97cf9ff5852ee35fd442691941f0c",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/RetroArch/probar-menu-escape.py",
+      "sha256": "ba112a33c2f708ca7a735ab3e95abaeaf8b1a48030dbcc20dbdd9a7be5e5d059",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/RetroArch/probar-neogeo.py",
+      "sha256": "aaa70c50b1ac745bfe66770c917559d4853d8c04db94e1f9aba4b7419fe56888",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/RetroArch/probar-sistemas.py",
+      "sha256": "1f44791640352247d683d95ccf9142f2aaa4ff31ab6dcf2894ce12f033378c8c",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/RetroArch/retroarch.cfg",
+      "sha256": "88fc06fcf2401f602c76b6ee796912cf3fba646a4bdb72c76e5e5a1483f97652",
+      "mode": 420,
+      "group": "controls"
+    },
+    {
+      "path": "Emuladores/RetroArch/retroarch.sh",
+      "sha256": "456dcfdcfae021ca40636135aa7fe8b66c5162bd6162debc8d21be7c2e26d971",
+      "mode": 493,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/actualizar-caratulas.py",
+      "sha256": "94f292607ae0873942edf148b4d24cd6bb4e45e9785922b325035b19a6ab9aab",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "Emuladores/importar-paquetes.py",
+      "sha256": "48c9a1c2f563cd20bb857bd18b1bd463236bc61c3b90cfb73a5cbaa8a0023ca6",
+      "mode": 420,
+      "group": "files"
+    },
+    {
+      "path": "applications/actualizar-biblioteca-retro.desktop",
+      "sha256": "e81295f0df422561dac6313ae8825e1be15722a822a8d17578fe93caf3da00c8",
+      "mode": 436,
+      "group": "files"
+    },
+    {
+      "path": "applications/biblioteca-retro.desktop",
+      "sha256": "1e840419175924ac6a5abd66ae6b49363b2d59c8d052938b24dab413beb59816",
+      "mode": 436,
+      "group": "files"
+    },
+    {
+      "path": "applications/ps2-armsx2.desktop",
+      "sha256": "1f74f9ed22badc6442474c53fec69c3fdd694ca2c2f9ef9aa57870ae052f4520",
+      "mode": 436,
+      "group": "files"
+    },
+    {
+      "path": "applications/ps2-shadow.desktop",
+      "sha256": "d0cfe6343c35cd370c97b1b9274baffa693e8d3cc2b1c84859b51eb211dc2ba2",
+      "mode": 436,
+      "group": "files"
+    }
+  ]
+}

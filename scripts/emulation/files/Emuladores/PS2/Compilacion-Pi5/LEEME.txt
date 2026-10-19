@@ -1,0 +1,22 @@
+ARMSX2 PARA PI 5 - COMPILACION EXPERIMENTAL
+Fuente: ARMSX2/ARMSX2, nightly-20261018, commit 0d525e4bdb02c1111dc47e313ee460481c11874d.
+Compilación local Release: clang 19, Cortex-A76, ARMv8.2+crypto, -O3 y ThinLTO.
+Se desactivaron las pruebas y sus hooks. La interfaz es SDL/Wayland; se añadió traducción de teclado y manejo correcto del estado pausado.
+La compilación oficial ya usaba LTO. No se ha demostrado una mejora sostenida sólo por los flags de CPU.
+No se han añadido cambios especulativos en shaders ni barreras del renderizador.
+
+Accesos:
+../Jugar-Shadow-Pi5.sh: perfil normal OpenGL 1x, mezcla mínima.
+../Jugar-Shadow-Pi5-sin-efectos.sh: mismo perfil con cuatro parches gráficos de Gabominated para SCUS-97472/C19A374E: quitar bloom, DOF, filtros y sombras.
+Fuente de los parches: https://github.com/Gabominated/PCSX2/blob/main/PCSX2%20Patches/SCUS-97472_C19A374E.pnach
+El perfil con parches se preparó como experimento; aún no se ha medido su mejora ni validado una partida completa.
+El aviso de patches.zip se corrigió copiando el paquete de la AppImage oficial.
+Los perfiles no modifican la ISO. Usan memoria y tarjetas independientes de la instalación habitual.
+
+Las muestras de las pruebas de pantalla no son una comparación controlada: hubo saltos de secuencia y cierres antes de completar algunas pruebas. Pi5 registró 15.4 FPS en una muestra; agrupación registró 28.6 FPS en otra secuencia; no deben compararse como porcentajes de mejora.
+La interfaz SDL abortó al salir en algunas pruebas previas. Se corrigió el tratamiento de pausa; queda pendiente una validación completa de pausa/salida tras ese cambio.
+
+Código en ../ARMSX2-Pi5-src, scripts y registros en esta carpeta.
+Dependencias extraídas en local/usr; no se instalaron paquetes del sistema.
+libshaderc_combined.a local se completó con glslang, SPIRV y SPIRV-Tools del mismo conjunto Debian; se guardó libshaderc_combined.debian.a como original.
+No se usó fast-math.

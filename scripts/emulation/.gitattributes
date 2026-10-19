@@ -1,0 +1,2 @@
+# Unified-diff context must retain its leading space and original indentation.
+files/Emuladores/PS2/Compilacion-Pi5/interfaz-pi5.patch -whitespace

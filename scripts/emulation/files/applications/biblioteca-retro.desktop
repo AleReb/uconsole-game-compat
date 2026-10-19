@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Biblioteca de juegos retro
+Comment=Game Boy, Game Boy Color, Game Boy Advance, SNES y PS2
+Exec=/home/ale/Games/Emuladores/Abrir-Biblioteca.sh
+Icon=applications-games
+Terminal=false
+Categories=Game;Emulator;

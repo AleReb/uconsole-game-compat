@@ -1,0 +1,11 @@
+gametitle=Shadow of the Colossus NTSC-U SCUS-97472 C19A374E
+// Graphics-only experiment. Author: Gabominated.
+// Source: https://github.com/Gabominated/PCSX2/blob/main/PCSX2%20Patches/SCUS-97472_C19A374E.pnach
+// Disable Bloom
+patch=1,EE,01189C90,word,00000000
+// Disable DOF
+patch=1,EE,01189CD4,word,00000000
+// Disable Filters
+patch=1,EE,01189D3C,word,00000000
+// Disable Shadows
+patch=1,EE,01189CB0,word,00000000

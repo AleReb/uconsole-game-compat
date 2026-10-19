@@ -1,0 +1,44 @@
+{
+  "snapshot_date": "2026-10-19",
+  "rom_counts_at_installation": {
+    "gb": 150,
+    "gbc": 100,
+    "gba": 150,
+    "snes": 325,
+    "ps2": 2,
+    "arcade": 375,
+    "neogeo": 138
+  },
+  "armsx2_source_commit": "0d525e4bdb02c1111dc47e313ee460481c11874d",
+  "controls": {
+    "mode": "Fn+G",
+    "start_raw_button": 5,
+    "select_raw_button": 4,
+    "left_shoulder_raw_button": 6,
+    "right_shoulder_raw_button": 7,
+    "left_shoulder_key": "]",
+    "right_shoulder_key": "[",
+    "escape": "menu",
+    "backspace": "configured in ES-DE, physical validation unresolved"
+  },
+  "validation": [
+    "SDL opens the uConsole device as GameController",
+    "SDL Start/Select bindings resolve to raw buttons 5/4",
+    "RetroArch loads the uConsole autoconfig profile",
+    "Nintendo systems and Arcade/Neo Geo sampled for startup, not full compatibility",
+    "Synthetic Escape via Hyprland did not prove menu opening with udev"
+  ],
+  "limitations": [
+    "No sustained FPS gain demonstrated for the custom ARMSX2 build",
+    "Shadow graphics patches remain experimental",
+    "Backspace physical diagnostic received no key presses",
+    "Some cover requests failed; a zero-byte Burnout cover was observed",
+    "Build helper expects locally prepared dependencies; not a complete dependency bootstrap"
+  ],
+  "restore_validation": [
+    "Dry run does not create destination directories",
+    "Complete restore rewrites paths and creates executable launchers and PS2 directory link",
+    "Repeating restore changes zero identical files",
+    "Controls-only restore backs up a changed destination before restoring it"
+  ]
+}

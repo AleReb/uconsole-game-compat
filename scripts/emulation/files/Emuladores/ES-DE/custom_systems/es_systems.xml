@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<systemList>
+  <system>
+    <name>gb</name>
+    <fullname>Nintendo Game Boy</fullname>
+    <path>/home/ale/Games/Emuladores/ROMs/gb</path>
+    <extension>.gb .GB .gbc .GBC .gba .GBA .sfc .SFC .smc .SMC .zip .ZIP</extension>
+    <command label="gambatte (RetroArch)">/home/ale/Games/Emuladores/RetroArch/retroarch.sh -L /home/ale/Games/Emuladores/RetroArch/local/usr/lib/aarch64-linux-gnu/libretro/gambatte_libretro.so %ROM%</command>
+    <platform>gb</platform>
+    <theme>gb</theme>
+  </system>
+  <system>
+    <name>gbc</name>
+    <fullname>Nintendo Game Boy Color</fullname>
+    <path>/home/ale/Games/Emuladores/ROMs/gbc</path>
+    <extension>.gb .GB .gbc .GBC .gba .GBA .sfc .SFC .smc .SMC .zip .ZIP</extension>
+    <command label="mGBA (RetroArch)">/home/ale/Games/Emuladores/RetroArch/retroarch.sh -L /home/ale/Games/Emuladores/RetroArch/local/usr/lib/aarch64-linux-gnu/libretro/mgba_libretro.so %ROM%</command>
+    <platform>gbc</platform>
+    <theme>gbc</theme>
+  </system>
+  <system>
+    <name>gba</name>
+    <fullname>Nintendo Game Boy Advance</fullname>
+    <path>/home/ale/Games/Emuladores/ROMs/gba</path>
+    <extension>.gb .GB .gbc .GBC .gba .GBA .sfc .SFC .smc .SMC .zip .ZIP</extension>
+    <command label="mgba (RetroArch)">/home/ale/Games/Emuladores/RetroArch/retroarch.sh -L /home/ale/Games/Emuladores/RetroArch/local/usr/lib/aarch64-linux-gnu/libretro/mgba_libretro.so %ROM%</command>
+    <platform>gba</platform>
+    <theme>gba</theme>
+  </system>
+  <system>
+    <name>snes</name>
+    <fullname>Super Nintendo</fullname>
+    <path>/home/ale/Games/Emuladores/ROMs/snes</path>
+    <extension>.gb .GB .gbc .GBC .gba .GBA .sfc .SFC .smc .SMC .zip .ZIP</extension>
+    <command label="snes9x (RetroArch)">/home/ale/Games/Emuladores/RetroArch/retroarch.sh -L /home/ale/Games/Emuladores/RetroArch/local/usr/lib/aarch64-linux-gnu/libretro/snes9x_libretro.so %ROM%</command>
+    <platform>snes</platform>
+    <theme>snes</theme>
+  </system>
+  <system>
+    <name>ps2</name>
+    <fullname>Sony PlayStation 2</fullname>
+    <path>/home/ale/Games/Emuladores/ROMs/ps2</path>
+    <extension>.iso .ISO .chd .CHD .cso .CSO</extension>
+    <command label="ARMSX2">/home/ale/Games/Emuladores/PS2/lanzar-desde-biblioteca.sh %ROM%</command>
+    <platform>ps2</platform>
+    <theme>ps2</theme>
+    <command label="ARMSX2 Pi5 (experimental)">python3 /home/ale/Games/Emuladores/PS2/Compilacion-Pi5/lanzar-shadow.py normal %ROM%</command>
+    <command label="ARMSX2 Pi5 - sin efectos (Shadow)">python3 /home/ale/Games/Emuladores/PS2/Compilacion-Pi5/lanzar-shadow.py sin-efectos %ROM%</command>
+  </system>
+  <system>
+    <name>arcade</name>
+    <fullname>Arcade - MAME 2003 Plus</fullname>
+    <path>/home/ale/Games/Emuladores/ROMs/arcade</path>
+    <extension>.zip .ZIP</extension>
+    <command label="MAME 2003 Plus (RetroArch)">/home/ale/Games/Emuladores/RetroArch/retroarch.sh -L /home/ale/Games/Emuladores/RetroArch/local/usr/lib/aarch64-linux-gnu/libretro/mame2003_plus_libretro.so %ROM%</command>
+    <platform>arcade</platform>
+    <theme>arcade</theme>
+  </system>
+  <system>
+    <name>neogeo</name>
+    <fullname>SNK Neo Geo</fullname>
+    <path>/home/ale/Games/Emuladores/ROMs/neogeo</path>
+    <extension>.zip .ZIP</extension>
+    <command label="FinalBurn Neo (RetroArch)">/home/ale/Games/Emuladores/RetroArch/retroarch.sh -L /home/ale/Games/Emuladores/RetroArch/local/usr/lib/aarch64-linux-gnu/libretro/fbneo_libretro.so %ROM%</command>
+    <platform>neogeo</platform>
+    <theme>neogeo</theme>
+  </system>
+</systemList>

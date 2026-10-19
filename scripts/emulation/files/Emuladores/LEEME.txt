@@ -1,0 +1,34 @@
+BIBLIOTECA RETRO - ES-DE 3.5.0 ARM64
+Guía completa de uso, importación, respaldos y actualizaciones: GUIA-DE-JUEGOS.md
+Abrir: ./Abrir-Biblioteca.sh o "Biblioteca de juegos retro" en el menú de aplicaciones.
+Funciona dentro de Debian; no cambia el sistema operativo ni el arranque.
+
+ROMs/gb: 150 juegos de Game Boy (Gambatte).
+ROMs/gbc: 100 juegos de Game Boy Color (mGBA).
+ROMs/gba: 150 juegos de Game Boy Advance (mGBA).
+ROMs/snes: 325 juegos de SNES (Snes9x).
+ROMs/ps2: enlace a PS2/Juegos, con Shadow of the Colossus y Burnout 3.
+ROMs/arcade: 375 archivos de Arcade (MAME 2003 Plus).
+Los paquetes Nintendo se descomprimieron en ZIP individuales que RetroArch abre directamente.
+Los paquetes originales están en Archivos; los de PS2, en PS2/Instaladores.
+
+Actualizar paquetes terminados: ./Actualizar-paquetes.sh
+Importa los paquetes conocidos de GB/GBC/GBA/SNES, Arcade - Mame 2003 Plus y Burnout desde Descargas. No toca archivos .crdownload.
+Para ver juegos añadidos mientras la biblioteca estaba abierta, usa el reinicio de ES-DE o vuelve a abrirla.
+
+Controles de RetroArch: flechas = cruceta, X/Z = botones principales, Enter = Start, Shift derecho = Select, Escape = abrir el menú del emulador. Para volver al catálogo, elige Quit RetroArch desde el menú principal.
+Los controles de ES-DE son independientes y se pueden configurar desde su menú.
+Partidas de Nintendo: RetroArch/Partidas. Estados: RetroArch/Estados.
+
+PS2 usa el emulador oficial ya configurado. Las opciones experimentales de la compilación Pi5 aparecen entre los emuladores alternativos tras reiniciar ES-DE.
+La interfaz no cambia la capacidad de emulación: PS2 puede seguir funcionando lento.
+
+Pruebas: un juego de cada sistema Nintendo arrancó y generó una captura correctamente. No se han probado individualmente los 725 títulos.
+Fuentes: https://es-de.org/ ; paquetes de Debian para RetroArch y núcleos.
+
+Actualizar juegos y carátulas: ./Actualizar-biblioteca.sh
+Solo carátulas: ./Actualizar-caratulas.sh
+
+ROMs/neogeo: 138 juegos de Neo Geo (FinalBurn Neo). BIOS del paquete en RetroArch/BIOS/fbneo.
+
+Controles uConsole Fn+G: Start/Select físicos, [ = R y ] = L; L/R superiores por Shift. Escape abre el menú. Detalles en CONTROLES-UCONSOLE.md.

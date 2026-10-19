@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Shadow of the Colossus (PS2)
+Exec=/home/ale/Games/Emuladores/PS2/Jugar-Shadow-of-the-Colossus.sh
+Icon=/home/ale/Games/Emuladores/PS2/squashfs-root/ARMSX2.png
+Terminal=false
+Categories=Game;Emulator;

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Actualizar biblioteca de juegos
+Comment=Importar paquetes descargados y añadir carátulas
+Exec=/home/ale/Games/Emuladores/Actualizar-biblioteca.sh
+Icon=applications-games
+Terminal=true
+Categories=Game;Emulator;
