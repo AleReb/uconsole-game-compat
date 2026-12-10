@@ -31,6 +31,10 @@ if [[ -d "${steam_root}" && -n "$(find "${steam_root}" -mindepth 1 -maxdepth 1 -
     exit 1
 fi
 
+echo "Installing Steam ARM64 host dependencies (sudo required)."
+sudo apt-get update
+sudo apt-get install -y libopenal1 lsof libsdl2-2.0-0 xdg-user-dirs libibus-1.0-5 libnm0
+
 mkdir -p "${package_dir}" "${dot_steam}" "${HOME}/.local/bin" \
     "${HOME}/.local/share/applications"
 printf '%s' "${channel}" > "${package_dir}/beta"
