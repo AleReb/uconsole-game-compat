@@ -71,7 +71,7 @@ scripts/steam-arm64/install.sh
 
 The script:
 
-1. verifies that the host is AArch64;
+1. verifies that the host is AArch64 and installs Debian host dependencies with `sudo apt-get` (OpenAL, SDL2, IBus, libnm, `lsof`, and `xdg-user-dirs`);
 2. downloads Valve's current `publicbeta` ARM64 manifest;
 3. extracts only Valve's ARM64 updater seed;
 4. installs Valve's current public-beta ARM64 Steam runtime;
@@ -103,6 +103,14 @@ file ~/.local/share/Steam/steamrtarm64/steam
 ```
 
 The result must include `ARM aarch64`.
+
+### Steam interface flickering
+
+If the Steam interface flickers, for example when moving the mouse, try turning
+off **Steam > Settings > Interface > Enable GPU accelerated rendering in web
+views**, then exit Steam completely and reopen it. This may make the interface
+slower, but does not disable GPU acceleration for games. The workaround has not
+been verified on the uConsole.
 
 ## Install the ARM compatibility tools
 
